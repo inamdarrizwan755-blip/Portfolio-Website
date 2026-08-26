@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rizwan Inamdar | Portfolio</title>
+<style>
+:root{--bg:#070b10;--panel:#101720;--line:#27313c;--text:#eef2f5;--muted:#a7b0bc;--accent:#b7ff38;--accent2:#6de6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 5%,#143124 0,transparent 26%),#070b10;color:var(--text);font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(183,255,56,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(183,255,56,.035) 1px,transparent 1px);background-size:55px 55px;mask-image:linear-gradient(#000,transparent 85%)}.orb{position:fixed;width:280px;height:280px;border-radius:50%;filter:blur(100px);opacity:.16;background:var(--accent);right:-80px;top:25%;pointer-events:none}
+.wrap{width:min(1180px,92%);margin:auto}.nav{position:sticky;top:14px;z-index:10;margin:14px auto;width:min(1180px,92%);display:flex;align-items:center;justify-content:space-between;padding:17px 24px;background:rgba(13,18,25,.82);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px}.logo{font-weight:900;letter-spacing:.5px}.logo span{color:var(--accent)}.links{display:flex;gap:23px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-size:14px}.links a:hover{color:var(--accent)}
+.hero{min-height:90vh;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center;padding:70px 0}.eyebrow{font:700 14px monospace;letter-spacing:2px;color:var(--accent);margin-bottom:24px}.hero h1{font-size:clamp(56px,9vw,118px);line-height:.9;margin:0 0 28px;letter-spacing:-5px}.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px #dfe5eb}.hero p{font-size:19px;line-height:1.8;color:var(--muted);max-width:680px}.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:16px 22px;border:1px solid var(--line);border-radius:13px;color:var(--text);text-decoration:none;font-weight:700;transition:.25s}.btn.primary{background:var(--accent);color:#0a0d08;border-color:var(--accent)}.btn:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(183,255,56,.13)}
+.profile-card{padding:28px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,#151d24,#0d1219);box-shadow:0 0 80px rgba(183,255,56,.08);position:relative;overflow:hidden}.profile-card:before{content:"";position:absolute;width:200px;height:200px;border-radius:50%;background:var(--accent);filter:blur(90px);opacity:.1;right:-60px;top:-50px}.avatar{height:290px;border-radius:22px;background:linear-gradient(135deg,#b7ff38,#78b928 45%,#101820 46%);display:grid;place-items:center;font-size:100px;font-weight:900;color:#101510;letter-spacing:-8px}.focus{font:600 13px monospace;color:var(--muted);margin-bottom:16px}.profile-card h2{font-size:34px;margin:20px 0 8px}.tags{font:14px monospace;color:var(--muted)}section{padding:100px 0;border-top:1px solid rgba(255,255,255,.06)}.head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}.head h2{font-size:clamp(38px,5vw,70px);margin:0;line-height:.95}.head p{color:var(--muted);max-width:480px;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(22,30,39,.9),rgba(10,14,20,.9));border:1px solid var(--line);border-radius:20px;padding:25px;transition:.25s}.card:hover{transform:translateY(-7px);border-color:#52603b}.card h3{margin:0 0 10px;font-size:20px}.card p,.card li{color:var(--muted);line-height:1.65;font-size:14px}.skill{display:inline-block;padding:10px 14px;margin:5px;border:1px solid var(--line);border-radius:999px;color:#dfe5eb;background:#0b1016}.timeline{display:grid;gap:16px}.timeline .card{display:grid;grid-template-columns:180px 1fr;gap:25px}.date{color:var(--accent);font:700 13px monospace;letter-spacing:1px}.project{min-height:240px}.project .num{font-size:13px;color:var(--accent);font-family:monospace}.contact{text-align:center;padding-bottom:120px}.contact h2{font-size:clamp(48px,8vw,100px);margin:10px 0}.email{font-size:clamp(20px,3vw,38px);color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
+.reveal{opacity:0;transform:translateY(25px);transition:all .7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr;min-height:auto;padding:80px 0}.grid{grid-template-columns:1fr}.timeline .card{grid-template-columns:1fr}.head{display:block}.hero h1{letter-spacing:-3px}.avatar{height:220px}}
+</style>
+</head>
+<body>
+<div class="orb"></div>
+<nav class="nav"><div class="logo">RI<span>_</span>PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<main class="wrap">
+<section class="hero" id="home">
+<div class="reveal">
+<div class="eyebrow">CSE • AI & DATA SCIENCE</div>
+<h1>RIZWAN<br><span>INAMDAR</span></h1>
+<div class="eyebrow">I AM A CSE–AIDS STUDENT</div>
+<p>I enjoy exploring Artificial Intelligence, data science, and new-age technologies while learning through hands-on projects and real-world applications.</p>
+<div class="btns"><a class="btn primary" href="#projects">View My Work ↗</a><a class="btn" href="https://www.linkedin.com/in/rijvan-inamdar-727a65319?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn ↗</a></div>
+</div>
+<div class="profile-card reveal">
+<div class="focus">CURRENT FOCUS / 2026</div>
+<div class="avatar">RI</div>
+<h2>CODE × AI</h2>
+<div class="tags">C++ • Java • JavaScript • Python</div>
+</div>
+</section>
+
+<section id="about"><div class="head reveal"><div><div class="eyebrow">01 / ABOUT</div><h2>BUILDING.<br>LEARNING.<br>GROWING.</h2></div><p>I am a second-year CSE–AIDS student at Sanjivani University. Alongside academics, I explore technology, hands-on projects, communication, and creative work.</p></div></section>
+
+<section id="skills"><div class="head reveal"><div><div class="eyebrow">02 / SKILLS</div><h2>TECH<br>STACK.</h2></div><p>A mix of programming, web development, databases, mobile development, and collaboration skills.</p></div>
+<div class="card reveal"><h3>Programming</h3><span class="skill">C</span><span class="skill">C++</span><span class="skill">Java</span><span class="skill">JavaScript</span><span class="skill">Python</span>
+<h3 style="margin-top:28px">Web & Mobile</h3><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Tailwind CSS</span><span class="skill">Bootstrap</span><span class="skill">Android Application Development</span>
+<h3 style="margin-top:28px">Databases & Soft Skills</h3><span class="skill">MySQL</span><span class="skill">Oracle</span><span class="skill">SQLite</span><span class="skill">Technical Presentation</span><span class="skill">Leadership</span><span class="skill">Team Collaboration</span><span class="skill">Problem Solving</span></div></section>
+
+<section id="experience"><div class="head reveal"><div><div class="eyebrow">03 / EXPERIENCE</div><h2>REAL<br>EXPOSURE.</h2></div><p>Early professional experience focused on web development and Python development.</p></div>
+<div class="timeline"><div class="card reveal"><div class="date">01/2026</div><div><h3>Web Developer</h3><p>TreeDevelopers Technologies</p></div></div><div class="card reveal"><div class="date">06/2024 – 07/2024</div><div><h3>Python Developer Trainee</h3><p>Thought Bliss Solutions</p></div></div></div></section>
+
+<section id="projects"><div class="head reveal"><div><div class="eyebrow">04 / PROJECTS</div><h2>THINGS<br>I BUILT.</h2></div><p>Projects combining IoT, cloud services, AI, computer vision, and real-time monitoring.</p></div>
+<div class="grid">
+<div class="card project reveal"><div class="num">01 / IOT + CLOUD</div><h3>An IoT Based Real-Time Environment Monitoring System Using Arduino and Cloud Service</h3><p>Designed to collect, transmit, and visualize sensor data such as temperature, humidity, and air quality for real-time monitoring and analysis.</p></div>
+<div class="card project reveal"><div class="num">02 / AI</div><h3>Emotion Aware Chatbot with Live Facial Emotion Detection</h3><p>Chatbot integrated with real-time facial emotion recognition using the FER-2013 dataset to provide adaptive, emotion-based responses.</p></div>
+<div class="card project reveal"><div class="num">03 / COMPUTER VISION</div><h3>Automatic Vehicle Number Plate Detection</h3><p>Real-time detection system using YOLOv9 to identify vehicle number plates from images and video streams for traffic monitoring and security use cases.</p></div>
+</div></section>
+
+<section id="education"><div class="head reveal"><div><div class="eyebrow">05 / EDUCATION</div><h2>THE<br>JOURNEY.</h2></div><p>Academic path from SSC and HSC through Diploma and current CSE–AIDS studies.</p></div>
+<div class="timeline">
+<div class="card reveal"><div class="date">08/2025 – PRESENT</div><div><h3>CSE – AIDS</h3><p>Sanjivani University (Best Private University)</p></div></div>
+<div class="card reveal"><div class="date">2023 – 2025</div><div><h3>Diploma of Education, Computer Technology</h3><p>Maharashtra State Board of Technical Education (MSBTE)</p></div></div>
+<div class="card reveal"><div class="date">2023</div><div><h3>HSC</h3><p>Maharashtra State Board of Secondary and Higher Secondary Education</p></div></div>
+<div class="card reveal"><div class="date">2020 – 2021</div><div><h3>SSC</h3><p>Maharashtra State Board of Secondary and Higher Secondary Education</p></div></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="eyebrow">LET'S BUILD SOMETHING</div><h2>LET'S<br><span style="color:var(--accent)">CONNECT.</span></h2><p style="color:var(--muted);margin-bottom:28px">Open to learning, collaboration, and interesting technology projects.</p><a class="email" href="mailto:inamdarrizwan755@gmail.com">inamdarrizwan755@gmail.com</a><div class="btns" style="justify-content:center"><a class="btn" href="https://www.linkedin.com/in/rijvan-inamdar-727a65319?utm_source=share_via&utm_content=profile&utm_medium=member_android">Visit LinkedIn ↗</a></div></section>
+</main>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body></html>
