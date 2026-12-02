@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inamdarrizwan755-blip.github.io/Portfolio-Website/sitemap.xml
